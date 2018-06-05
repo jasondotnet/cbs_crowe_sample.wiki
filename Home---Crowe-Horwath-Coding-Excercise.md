@@ -1,0 +1,1 @@
+I built this project using Visual Studio Professional 2017 15.7.2; in mind its a simple solution to produce and consume an API and follow the basic business requirements for writing to console: "Hello World"
